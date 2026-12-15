@@ -1,15 +1,24 @@
 <!-- [KK] README standard: public product / distribution repository -->
+<!-- Ocean Sunset — Coastal Edition: theme-aware slogan and organization-credit assets. -->
 <!-- Add the approved brand banner above the title when it is available. -->
 
 <h1 align="center">Warcraft [KK]</h1>
 
-<p align="center"><strong>Lightweight addons. Modular design. One connected ecosystem.</strong></p>
+<p align="center"><strong>Lightweight addons. Endless possibilities.</strong></p>
 
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/branding/slogan-dark.svg">
+    <img src="assets/branding/slogan-light.svg" alt="everything&#x27;s okay 🌴">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/kokonutkrew"><img src="https://img.shields.io/badge/KK-Kokonut%20Krew-805B08?labelColor=805A36" alt="KK: Kokonut Krew"></a>
   <img src="https://img.shields.io/badge/status-in%20development-orange" alt="Status: In development">
   <img src="https://img.shields.io/badge/addons-free-brightgreen" alt="Addons: Free">
-  <img src="https://img.shields.io/badge/platform-World%20of%20Warcraft-365f91" alt="Platform: World of Warcraft">
-  <img src="https://img.shields.io/badge/architecture-modular-8250df" alt="Architecture: Modular">
+  <img src="https://img.shields.io/badge/platform-World%20of%20Warcraft-18242E" alt="Platform: World of Warcraft">
+  <img src="https://img.shields.io/badge/architecture-modular-0969B3" alt="Architecture: Modular">
 </p>
 
 <p align="center">
@@ -48,10 +57,10 @@ The following is the initial product direction, not a list of available download
 
 | Product | Purpose | Status |
 | --- | --- | --- |
-| **Core [KK]** | Shared runtime, compatibility interfaces, settings, and module services | Planned |
+| **Kokonut Core [KK]** | Shared runtime, compatibility interfaces, settings, and module services | Planned |
 | **Guildmate [KK]** | Guild management and quality-of-life tools | Existing project; integration planned |
 | **Companion [KK]** | Desktop addon discovery, installation, updates, backups, and recovery | Planned |
-| **[KK] SDK** | Public developer tools, API definitions, examples, and module templates | Planned |
+| **Workshop [KK]** | Public developer tools, API definitions, examples, and module templates | Planned |
 | **Community extensions** | Independently developed modules using the public [KK] API | Planned |
 
 Additional modules and integrations will be introduced as the foundation matures. Official modules will be independently installable, with shared dependencies installed only when required.
@@ -112,7 +121,7 @@ This README is the initial public overview. Detailed installation, troubleshooti
 | --- | --- |
 | Official downloads and release notes | [GitHub Releases](https://github.com/kokonutkrew/kk-warcraft/releases) |
 | Bug reports and feature requests | [GitHub Issues](https://github.com/kokonutkrew/kk-warcraft/issues) (when enabled) |
-| Developer SDK and API documentation | [kk-warcraft-sdk](https://github.com/kokonutkrew/kk-warcraft-sdk) (SDK in development) |
+| Workshop [KK] and API documentation | [kk-warcraft-sdk](https://github.com/kokonutkrew/kk-warcraft-sdk) (SDK in development) |
 
 ---
 
@@ -121,7 +130,7 @@ This README is the initial public overview. Detailed installation, troubleshooti
 - [ ] Establish repository standards and the release package specification.
 - [ ] Publish the initial verified addon package and update catalog.
 - [ ] Build Companion [KK] with installation, updates, and recovery.
-- [ ] Establish Core [KK] and integrate Guildmate.
+- [ ] Establish Kokonut Core [KK] and integrate Guildmate.
 - [ ] Validate compatibility across additional WoW clients, beginning with Retail.
 - [ ] Publish the initial SDK and developer documentation.
 - [ ] Enable curated community module discovery.
@@ -160,6 +169,12 @@ Please do not post exploitable security vulnerabilities or sensitive information
 
 ---
 
+## About [KK]
+
+[KK] stands for Kokonut Krew and also reflects `kk`, the familiar online shorthand for okay. We build approachable, reliable software with a community-minded outlook and a subtle island influence. The goal is to make the experience a little easier for players and developers alike.
+
+---
+
 ## Contributors
 
 Thank you to everyone who helps build, test, document, translate, and improve the [KK] ecosystem. Contributions extend beyond writing code, and we intend to recognize the people behind them.
@@ -192,4 +207,9 @@ This README does not itself grant a software license. Project branding and third
 
 Warcraft [KK] is an independent project and is not affiliated with, endorsed by, or sponsored by Blizzard Entertainment. World of Warcraft and Warcraft are trademarks or registered trademarks of Blizzard Entertainment, Inc., in the United States and/or other countries.
 
-<p align="center"><sub>Built by Kokonut Krew · [KK]</sub></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/branding/signature-dark.svg">
+    <img src="assets/branding/signature-light.svg" alt="everything&#x27;s kk 🌴 · Built by Kokonut Krew · [KK]">
+  </picture>
+</p>
